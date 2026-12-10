@@ -1,5 +1,5 @@
 {% set name = "django-guardian" %}
-{% set version = "3.5.2" %}
+{% set version = "3.5.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: ca14b7c9cc37bc852f3749f8a998a76cfd0ebbd66ac85726ef331289a712d389
+  sha256: 049cbc325643b4d3c7a9f35400d3a811f315730b61e2e8c55bbcc1abeb1ed13c
 
 build:
   noarch: python
